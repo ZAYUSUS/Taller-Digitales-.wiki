@@ -1,6 +1,6 @@
-**Wiki**
+# **Wiki**
 
-[Home](https://github.com/ZAYUSUS/Taller-Digitales-/wiki)
+ [Home](https://github.com/ZAYUSUS/Taller-Digitales-/wiki)
 
-**Laboratorio 1**
-
+## **Laboratorios**
+## [Laboratorio 1](https://github.com/ZAYUSUS/Taller-Digitales-/wiki/Laboratorio-1)
