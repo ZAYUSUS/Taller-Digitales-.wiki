@@ -16,6 +16,8 @@ diferencias entre las variantes ∗ ∈ {L, LS y HC}.
 *  rango de tensiones de entrada y salida
 * tiempos de propagación y transición
 8. Revise la hoja de datos de los circuitos integrados 74∗00,74∗02,74∗04,74∗14, 4001, 4011,
-4069 y 40106. Resuma para qu´e sirve cada uno.
+4069 y 40106. Resuma para qué sirve cada uno.
+
 ## Respuestas
 1. 
+
