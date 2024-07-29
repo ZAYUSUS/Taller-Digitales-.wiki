@@ -24,14 +24,18 @@ diferencias entre las variantes ∗ ∈ {L, LS y HC}.
 ***
  
 2. **Características de la familia CMOS 4000.**  
-   Como se encontró en <a href="#ref1" id="ref1">[1]</a> la familia CMOS 4000 es una serie de circuitos integrados que funcionan como compuertas lógicas que van desde AND, OR o NAND, en esta familia se pueden encontrar contadores y multiplexores. Algunas de las características de esta familia es que está diseñada para trabajar con bajo consumo de potencia. 
+   Como se encontró en <a href="#ref1" id="ref1">[x]</a> la familia CMOS 4000 es una serie de circuitos integrados que funcionan como compuertas lógicas que van desde AND, OR o NAND, en esta familia se pueden encontrar contadores y multiplexores. Algunas de las características de esta familia es que está diseñada para trabajar con bajo consumo de potencia. 
 
 ![Logic Gate CMOS 400 Series](https://www.futurlec.com/Pictures/Package/PDIP16_200.jpg)
 
 ***
 5. **Tiempos de propagación y tiempos de transmisión**
-   * t<sub>PHL</sub> : Se refiere al tiempo de propagación de High to Low
-   * t<sub>PLH</sub> : tiempo de propagaci
+   * t<sub>PHL</sub> : Tiempo de propagación del output para cambiar de High a Low.
+   * t<sub>PLH</sub> : Tiempo de propagación Low to High, es lo contrario al t<sub>PHL</sub>.
+   * t<sub>PD</sub>  : Retraso de propagación. Según <a href="#ref2" id="ref2">[x]</a> el retraso de propagación es la diferencia de tiempo por la que la entrada y la salida pasan por el 50% de su amplitud.
+
+![Propagation times](https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Propagation_delay_timing_diagram.svg/400px-Propagation_delay_timing_diagram.svg.png)
+
 
 
 
@@ -39,7 +43,8 @@ diferencias entre las variantes ∗ ∈ {L, LS y HC}.
 
 # Referencias
 
-<a id="ref1" href="#ref1">[1]</a> “CMOS 4000 Series”, Futurlec.com. [En línea]. Disponible en: https://www.futurlec.com/IC4000Seriesb.shtml. [Consultado: 29-jul-2024].
+<a id="ref1" href="#ref1">[x]</a> “CMOS 4000 Series”, Futurlec.com. [En línea]. Disponible en: https://www.futurlec.com/IC4000Seriesb.shtml. [Consultado: 29-jul-2024].  
+<a id="ref2" href="#ref1">[x]</a> [En línea]. Disponible en: http://chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://ece-research.unm.edu/payman/classes/ECE321/lectures/lecture12.pdf. [Consultado: 29-jul-2024].
 
 
 
