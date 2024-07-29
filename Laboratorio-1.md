@@ -23,4 +23,8 @@ diferencias entre las variantes ∗ ∈ {L, LS y HC}.
 
 ***
  
-2. Características de la familia CMOS 4000
+2. Características de la familia CMOS 4000.
+   
+Para 
+
+
