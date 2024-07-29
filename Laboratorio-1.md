@@ -34,7 +34,7 @@ diferencias entre las variantes ∗ ∈ {L, LS y HC}.
    * t<sub>PLH</sub> : Tiempo de propagación Low to High, es lo contrario al t<sub>PHL</sub>.
    * t<sub>PD</sub>  : Retraso de propagación. Según <a href="#ref2" id="ref2">[x]</a> el retraso de propagación es la diferencia de tiempo por la que la entrada y la salida pasan por el 50% de su amplitud.
 
-![Propagation times](https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Propagation_delay_timing_diagram.svg/400px-Propagation_delay_timing_diagram.svg.png)
+![Propagation times](https://github.com/ZAYUSUS/Taller-Digitales-/blob/main/Laboratorio_1/Images/propagation_times.png)
 
 
 
