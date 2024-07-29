@@ -19,5 +19,6 @@ diferencias entre las variantes ∗ ∈ {L, LS y HC}.
 4069 y 40106. Resuma para qué sirve cada uno.
 
 ## Respuestas
-1. 
-
+1.
+ 
+2.
