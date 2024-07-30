@@ -60,10 +60,25 @@ diferencias entre las variantes ∗ ∈ {L, LS y HC}.
 </figure>
 
 ***
-8. **Circuitos integrados 74∗00,74∗02,74∗04,74∗14, 4001, 4011,
-4069 y 40106**
-   ### Circuito 74*00
-       
+8. **Circuitos integrados 74∗00,74∗02,74∗04,74∗14, 4001, 4011, 4069 y 40106**
+
+   **Circuito 74*00**
+
+      Quad 2-Input Nand. Tiene una característica de Low power Schottky esta basandonos en <a href="ref5">[5]</a> nos dice que nos garantiza disipación y tiempo de propagación pequeño, por lo que es muy eficiente.
+
+   **Circuito 74*02**
+
+      Quad 2-Input NOR Gate, al ser parte de la familia 74 comparte características con el 74*00.
+
+   **Circuito 74*04**
+
+      Hex Inverting Gates, posee 6 pins independientes, cada uno funciona como un inversor.
+
+   **Circuito 74*14**
+
+      Dual Gate Hex inverter, transforma señales de entrada con cambios lentos en señales de salida nítidas y sin vibraciones.
+
+   **Circuito 4011**
 
 
 ***
@@ -77,7 +92,7 @@ diferencias entre las variantes ∗ ∈ {L, LS y HC}.
 
 <a id="ref4">[4]</a> [En línea]. Disponible en: http://chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://ece-research.unm.edu/payman/classes/ECE321/lectures/lecture12.pdf. [Consultado: 29-jul-2024].
 
-
+<a id="ref5">[5]</a> J. L. Marin, “Curso de electr�nica digital (II)”, Www.uv.es. [En línea]. Disponible en: https://www.uv.es/~marinjl/electro/digital2.html. [Consultado: 30-jul-2024].
 
 
 
