@@ -59,19 +59,23 @@ diferencias entre las variantes ∗ ∈ {L, LS y HC}.
   <figcaption>Fig.3 Tiempos de transición.</figcaption>
 </figure>
 
-
+***
+8. **Circuitos integrados 74∗00,74∗02,74∗04,74∗14, 4001, 4011,
+4069 y 40106**
+   ### Circuito 74*00
+       
 
 
 ***
 
 # Referencias
-<a id="ref3" href="#ref1">[1]</a> A. Garaipoom, “CMOS circuit 4000 Series and how to use”, Eleccircuit.com, 20-may-2020. [En línea]. Disponible en: https://www.eleccircuit.com/cmos-circuit. [Consultado: 30-jul-2024].
+<a id="ref1">[1]</a> A. Garaipoom, “CMOS circuit 4000 Series and how to use”, Eleccircuit.com, 20-may-2020. [En línea]. Disponible en: https://www.eleccircuit.com/cmos-circuit. [Consultado: 30-jul-2024].
 
-<a id="ref3" href="#ref1">[2]</a> “CMOS 4000 Series”, Futurlec.com. [En línea]. Disponible en: https://www.futurlec.com/IC4000Seriesb.shtml. [Consultado: 29-jul-2024].
+<a id="ref2">[2]</a> “CMOS 4000 Series”, Futurlec.com. [En línea]. Disponible en: https://www.futurlec.com/IC4000Seriesb.shtml. [Consultado: 29-jul-2024].
 
-<a id = "ref3" href="ref3">[3]</a> [En línea]. Disponible en: http://chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://wiki.analog.com/_media/university/courses/4000_series_article.pdf. [Consultado: 30-jul-2024].  
+<a id = "ref3">[3]</a> [En línea]. Disponible en: http://chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://wiki.analog.com/_media/university/courses/4000_series_article.pdf. [Consultado: 30-jul-2024].  
 
-<a id="ref4" href="#ref4">[4]</a> [En línea]. Disponible en: http://chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://ece-research.unm.edu/payman/classes/ECE321/lectures/lecture12.pdf. [Consultado: 29-jul-2024].
+<a id="ref4">[4]</a> [En línea]. Disponible en: http://chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://ece-research.unm.edu/payman/classes/ECE321/lectures/lecture12.pdf. [Consultado: 29-jul-2024].
 
 
 
