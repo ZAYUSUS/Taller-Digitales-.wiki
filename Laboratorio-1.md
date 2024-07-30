@@ -27,8 +27,8 @@ diferencias entre las variantes ∗ ∈ {L, LS y HC}.
  
 2. **Características de la familia CMOS 4000.**  
 
-   Las familias de ICs son circuitos que se fabrican con las mismas propiedades electricas para que su uso a gran escala sea más sencillo de controlar <a href="#ref1" id="ref1">[1]</a>.
-   Como se encontró en <a href="#ref2" id="ref2">[2]</a> la familia CMOS 4000 es una serie de circuitos integrados que funcionan como compuertas lógicas que van desde AND, OR o NAND, en esta familia se pueden encontrar contadores y multiplexores. Algunas de las características de esta familia es que está diseñada para trabajar con bajo consumo de potencia. A partir de la información de <a href="#ref3" id="ref3">[3]</a> esta familia cuenta con al menos 150 circuitos lógicos que trabajan en un rango de voltajes de entre los 3V y los 15V.
+   Las familias de ICs son circuitos que se fabrican con las mismas propiedades electricas para que su uso a gran escala sea más sencillo de controlar <a href="#ref1">[1]</a>.
+   Como se encontró en <a href="#ref2">[2]</a> la familia CMOS 4000 es una serie de circuitos integrados que funcionan como compuertas lógicas que van desde AND, OR o NAND, en esta familia se pueden encontrar contadores y multiplexores. Algunas de las características de esta familia es que está diseñada para trabajar con bajo consumo de potencia. A partir de la información de <a href="#ref3">[3]</a> esta familia cuenta con al menos 150 circuitos lógicos que trabajan en un rango de voltajes de entre los 3V y los 15V.
 
 <figure>
   <img src=https://github.com/ZAYUSUS/Taller-Digitales-/blob/main/Laboratorio_1/Images/4000-series-output.png width="600">
@@ -42,7 +42,7 @@ diferencias entre las variantes ∗ ∈ {L, LS y HC}.
     - **Tiempos de propagación**
        * t<sub>PHL</sub> : Tiempo de propagación del output para cambiar de High a Low.
        * t<sub>PLH</sub> : Tiempo de propagación Low to High, es lo contrario al t<sub>PHL</sub>.
-       * t<sub>PD</sub>  : Retraso de propagación. Según <a href="#ref4" id="ref4">[4]</a> el retraso de propagación es la diferencia de tiempo por la que la entrada y la salida pasan por el 50% de su amplitud.
+       * t<sub>PD</sub>  : Retraso de propagación. Según <a href="#ref4">[4]</a> el retraso de propagación es la diferencia de tiempo por la que la entrada y la salida pasan por el 50% de su amplitud.
 
 <figure>
    <img src=https://github.com/ZAYUSUS/Taller-Digitales-/blob/main/Laboratorio_1/Images/propagation_times.png alt="Propagation Delay" width="400"/>
@@ -51,8 +51,8 @@ diferencias entre las variantes ∗ ∈ {L, LS y HC}.
  </figure>
 
    - **Tiempos de transición**
-       * t<sub>r</sub> : Tiempo que le toma a la salida pasar de Low a High.<a href="#ref4" id="ref4">[4]</a>
-       * t<sub>f</sub> : Tiempo que le toma a la salida pasar de High a Low.<a href="#ref4" id="ref4">[4]</a>
+       * t<sub>r</sub> : Tiempo que le toma a la salida pasar de Low a High.<a href="#ref4">[4]</a>
+       * t<sub>f</sub> : Tiempo que le toma a la salida pasar de High a Low.<a href="#ref4">[4]</a>
 
 <figure>
   <img src=https://github.com/ZAYUSUS/Taller-Digitales-/blob/main/Laboratorio_1/Images/rise_fall.png width="400">
