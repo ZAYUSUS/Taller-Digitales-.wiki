@@ -5,7 +5,7 @@
 Este laboratorio consta de un cuestionario previo y 5 ejercicios.
 
 # Cuestionario Previo
-## Preguntas
+  ## Preguntas
 1. Investigue las características de las familias TTL bajo las series 74∗xx en particular las
 diferencias entre las variantes ∗ ∈ {L, LS y HC}.
 2. Investigue las características de la familia CMOS 4000.
