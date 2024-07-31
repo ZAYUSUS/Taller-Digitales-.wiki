@@ -79,6 +79,8 @@ diferencias entre las variantes ∗ ∈ {L, LS y HC}.
       Dual Gate Hex inverter, transforma señales de entrada con cambios lentos en señales de salida nítidas y sin vibraciones.
 
    **Circuito 4011**
+     
+     
 
 
 ***
