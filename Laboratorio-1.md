@@ -96,5 +96,11 @@ diferencias entre las variantes ∗ ∈ {L, LS y HC}.
 
 <a id="ref5">[5]</a> J. L. Marin, “Curso de electr�nica digital (II)”, Www.uv.es. [En línea]. Disponible en: https://www.uv.es/~marinjl/electro/digital2.html. [Consultado: 30-jul-2024].
 
+<a id="ref6">[6]</a> “74LS02 Datasheet”, Futurlec.com. [En línea]. Disponible en: https://www.futurlec.com/74LS/74LS02.shtml. [Consultado: 30-jul-2024].
+
+<a id="ref6">[7]</a>
+
+<a id="ref6">[8]</a>
+
 
 
