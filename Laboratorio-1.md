@@ -107,9 +107,18 @@ diferencias entre las variantes ∗ ∈ {L, LS y HC}.
 
 ***
 
-14.**Modelado de compartamiento y de estructura en diseño digital**
+14. **Modelado de compartamiento y de estructura en diseño digital**
+   
+     En este caso se basa la definición en <a href = "ref13">[13]<a/>, el modelado de comportamiento se trata de describir circuitos complejos por medio de un lenguage de programación por ejemplo VHDL. El modelado de estructura consiste en conectar componentes instanciados en el lenguaje para funcionar como un circuito. 
 
-     
+***
+
+17. **Proyectos en YOSYS y nextpnr**
+  
+    Como lo dice la página oficial de YOSYS <a href="ref14">[14]</a> :
+
+    * YOSYS : Yosys es un framework para la síntesis de RTL y más. Actualmente tiene un amplio soporte para Verilog-2005 y proporciona un conjunto básico de algoritmos de síntesis para varias aplicaciones.
+    * nextpnr : nextpnr tiene como objetivo ser una herramienta de colocación y enrutamiento de FPGA independiente del proveedor, orientada al tiempo y de software libre (FOSS).
 
 ***
 
@@ -138,5 +147,7 @@ diferencias entre las variantes ∗ ∈ {L, LS y HC}.
 
 <a id="ref12">[12]</a> “Schmitt Trigger: ¿Qué es y cómo funciona?”, Descubrearduino.com, 05-abr-2021. .
 
-<a id="ref13">[13]</a>
+<a id="ref13">[13]</a> Amd.com. [En línea]. Disponible en: https://www.amd.com/content/dam/amd/en/documents/university/vivado-teaching/hdl-design/2013x/Nexys4/VHDL/docs-pdf/VHDL-Lab1_Vivado.pdf. [Consultado: 01-ago-2024].
+
+<a id="ref14">[14]</a> “Open source”, Yosyshq.com. [En línea]. Disponible en: https://www.yosyshq.com/open-source. [Consultado: 01-ago-2024].
 
