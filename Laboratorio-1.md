@@ -68,20 +68,48 @@ diferencias entre las variantes ∗ ∈ {L, LS y HC}.
 
    **Circuito 74*02**
 
-      Quad 2-Input NOR Gate, al ser parte de la familia 74 comparte características con el 74*00.
+      Quad 2-Input NOR Gate <a href="ref6">[6]</a>, al ser parte de la familia 74 comparte características con el 74*00.
 
    **Circuito 74*04**
 
-      Hex Inverting Gates, posee 6 pins independientes, cada uno funciona como un inversor.
+      Hex Inverting Gates<a href="ref7">[7]</a>, posee 6 pins independientes, cada uno funciona como un inversor.
 
    **Circuito 74*14**
 
-      Dual Gate Hex inverter, transforma señales de entrada con cambios lentos en señales de salida nítidas y sin vibraciones.
+      Schmitt Trigger Dual Gate Hex inverter<a href="ref8">[8]</a>, transforma señales de entrada con cambios lentos en señales de salida nítidas y sin vibraciones.
 
+   **Circuito 4001**
+
+     Este circuito según <a href="ref8">[8]</a> es una NOR Buffered B series Gate, con caracterísitca Low Power TTL, salidas simétricas, entre otras.
+     
    **Circuito 4011**
      
-     
+     El 4011 es una NAND Buffered B series Gate que posee las mismas características que el 4011.
 
+   **Circuito 4069**
+
+     Circuito inversor <a href= "ref10">[10]<a/>, contiene 6 circuitos inversores en su interior.
+
+   **Circuito 40106**
+
+     Hex Schmitt trigger <a href="ref11">[11]<a/>,Consta de seis circuitos de disparo Schmitt. Cada circuito funciona como un inversor con 
+     acción de disparo Schmitt en la entrada.
+
+***
+11. **Circuito Schmitt Trigger**
+
+      En <a href = "ref12">[12]<a/> encontramos la siguiente definición _"" Un disparador Schmitt es una forma de circuito comparador que tiene histéresis o diferentes niveles de conmutación de entrada para cambiar la salida entre los dos estados.""_, su funcionamiento para cancelar el ruido consta de dos voltajes de umbral uno superior VUT y el otro inferior VUL, esto hace que la señal de salida se encuentre en baja hasta que la entrada llega al VUT y que esté en alta hasta que la entrada pase por el VUL.
+<figure>
+   <img src=https://github.com/ZAYUSUS/Taller-Digitales-/blob/main/Laboratorio_1/Images/schmitt.png alt="Propagation Delay" width="400"/>
+   <img src=https://github.com/ZAYUSUS/Taller-Digitales-/blob/main/Laboratorio_1/Images/funcion_schmitt.png alt="Propagation Delay" width="600"/>
+<figcaption>Fig.4 Circuito Schmitt Trigger y ejemplo de su funcionamiento.</figcaption>
+ </figure>
+
+***
+
+14.**Modelado de compartamiento y de estructura en diseño digital**
+
+     
 
 ***
 
@@ -98,9 +126,17 @@ diferencias entre las variantes ∗ ∈ {L, LS y HC}.
 
 <a id="ref6">[6]</a> “74LS02 Datasheet”, Futurlec.com. [En línea]. Disponible en: https://www.futurlec.com/74LS/74LS02.shtml. [Consultado: 30-jul-2024].
 
-<a id="ref6">[7]</a>
+<a id="ref7">[7]</a>“74LS04 Datasheet”, Futurlec.com. [En línea]. Disponible en: https://www.futurlec.com/74LS/74LS04.shtml. [Consultado: 30-jul-2024].
 
-<a id="ref6">[8]</a>
+<a id="ref8">[8]</a>“74LS14 datasheet(1/3 pages) MOTOROLA”, Alldatasheet.com. [En línea]. Disponible en: https://html.alldatasheet.com/html-pdf/5655/MOTOROLA/74LS14/257/1/74LS14.html. [Consultado: 30-jul-2024].
 
+<a id="ref9">[9]</a> Electroschematics.com. [En línea]. Disponible en: https://www.electroschematics.com/wp-content/uploads/2013/08/CD4001-datasheet.pdf. [Consultado: 31-jul-2024].
 
+<a id="ref10">[10]</a> “CD4069 Datasheet(PDF)”, Alldatasheet.es. [En línea]. Disponible en: https://www.alldatasheet.es/datasheet-pdf/pdf/50860/FAIRCHILD/CD4069.html. [Consultado: 01-ago-2024].
+
+<a id="ref11">[11]</a> “HCF40106 datasheet, PDF”, Alldatasheet.com. [En línea]. Disponible en: https://www.alldatasheet.com/view.jsp?Searchword=Hcf40106%20datasheet&gad_source=1&gclid=Cj0KCQjwwae1BhC_ARIsAK4Jfrys6_wOLKlJanR4E7-W5zKuiaffNLzn_-MUYsCjfwvF6yBi49LgKNIaAgTTEALw_wcB. [Consultado: 01-ago-2024].
+
+<a id="ref12">[12]</a> “Schmitt Trigger: ¿Qué es y cómo funciona?”, Descubrearduino.com, 05-abr-2021. .
+
+<a id="ref13">[13]</a>
 
