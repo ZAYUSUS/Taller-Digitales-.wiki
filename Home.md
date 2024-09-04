@@ -8,4 +8,5 @@ En este repositorio se guardará todo lo relacionado con el curso Taller de Dise
  - [Ejercicio 2](https://github.com/ZAYUSUS/Taller-Digitales-/tree/main/Laboratorio_1/Ejercicio_2/src)
  - [Ejercicio 3](https://github.com/ZAYUSUS/Taller-Digitales-/tree/main/Laboratorio_1/Ejercicio_3/src)
  - [Ejercicio 5](https://github.com/ZAYUSUS/Taller-Digitales-/tree/main/Laboratorio_1/Ejercicio_5/src)
+
  [Laboratorio 2](https://github.com/ZAYUSUS/Taller-Digitales-/tree/main/Laboratorio_2)
