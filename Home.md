@@ -15,6 +15,7 @@ En este repositorio se guardará todo lo relacionado con el curso Taller de Dise
  - [Ejercicio 1](https://github.com/ZAYUSUS/Taller-Digitales-/tree/main/Laboratorio_2/Ejercicio_1/src)
  - [Ejercicio 2y3](https://github.com/ZAYUSUS/Taller-Digitales-/tree/main/Laboratorio_2/Ejercicio_2)
  - [Ejercicio 4](https://github.com/ZAYUSUS/Taller-Digitales-/tree/main/Laboratorio_2/Ejercicio_4)
+
  [Laboratorio 3](https://github.com/ZAYUSUS/Taller-Digitales-/tree/main/Laboratorio_3)
  - [Cuestionario previo](https://github.com/ZAYUSUS/Taller-Digitales-/blob/main/Laboratorio_2/Cuestionario_previo_lab_2.pdf)
  - [Documentación](https://github.com/ZAYUSUS/Taller-Digitales-/blob/main/Laboratorio_2/Laboratorio_2_Documentacion.pdf)
